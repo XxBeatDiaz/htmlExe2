@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExeFrom</title>
+</head>
+
+<body>
+    <h1>Personal details</h1>
+    <form action="submit_personal.html" method="get" target="_blank">
+
+        <fieldset style="width: 340px; border: 2px solid red;">
+            <legend>Personal details</legend>
+            <label>Name: <input type="text" name="username" required minlength="2"></label><br><br>
+            <label>Email: <input type="email" name="email" required></label><br><br>
+            <label>Phone number: <input type="tel" name="phone"></label><br><br>
+            <label>Password: <input type="password" name="password" required></label><br><br>
+            <button type="submit">Submit</button>
+        </fieldset><br>
+
+        <fieldset style="width: 340px; border: 2px solid blue;">
+            <legend>Ticket & Workshop</legend>
+            <label>Ticket type:
+                <select name="ticket" required>
+                    <option value="standard">Standard</option>
+                    <option value="vip">VIP</option>
+                    <option value="student">Student</option>
+                </select>
+            </label><br><br>
+
+            <fieldset>
+                <legend>Workshop</legend>
+                <label>Performance:<input type="checkbox" name="workshop" value="performance" required></label>
+                <label>Accessibility:<input type="checkbox" name="workshop" value="accessibility"></label>
+                <label>Testing:<input type="checkbox" name="workshop" value="testing"></label><br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Diet</legend>
+                <label>None:<input type="radio" name="diet" value="none" checked></label><br>
+                <label>Vegan:<input type="radio" name="diet" value="vegan"></label><br>
+                <label>Kosher:<input type="radio" name="diet" value="kosher"></label><br>
+                <label>Halal:<input type="radio" name="diet" value="halal"></label><br>
+                <label>Other:<input type="radio" name="diet" value="other"></label><br>
+            </fieldset>
+
+        </fieldset><br>
+
+        <fieldset style="width: 340px; border: 2px solid rgb(73, 215, 73);">
+            <legend>Upload file</legend>
+            <label><input type="file" name="usersFiles" accept=".png, .jpg, .pdf" required></label>
+        </fieldset>
+    </form>
+</body>
+</html>
